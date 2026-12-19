@@ -1,0 +1,1189 @@
+{
+ "upstream": "https://github.com/openai/math",
+ "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+ "modules": 95,
+ "body": "text after the import block, without the release note on selected imports and surrounding blank lines",
+ "files": [
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Branching.CopyComputes",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Branching/CopyComputes.lean",
+   "release_sha256_lf": "ae439055ebd3fc844453b563aaab74232f4cbe4df6dbbabc508af79e1799ef77",
+   "body_sha256_lf": "fcfb7386d28e6404a8b0bcc4133395d9552749f175e3a3253e74fbdab030b921",
+   "shipped_sha256_lf": "f9a9794b88b9e587feccdbbfe159f06a1941968f7334d98bf5f0641167c10fa3",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Op"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Encoding.CutMatrix",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Encoding/CutMatrix.lean",
+   "release_sha256_lf": "0b28390f68e4f00b275f6b872b62e53a7d33da73797a86930d288ebf423fc990",
+   "body_sha256_lf": "24ef7cd28f3205f137a0a81f139a87f96e7d6ee5bfdecc44cf506befc5773dec",
+   "shipped_sha256_lf": "443507f28c5e54be4d620474268ac096c82fa163400e80dbbe79745f24171995",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.KindRows"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Encoding.DivNatWords",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Encoding/DivNatWords.lean",
+   "release_sha256_lf": "04e22cbedecbb066477cd652f5766d23d299e92a5cf057917925b37f3d2ef6b4",
+   "body_sha256_lf": "9658d12faa0c9dedf895dc901b8cb1930f3b139882b8cacf889a6a575ea882cd",
+   "shipped_sha256_lf": "cb9d06e273f1afceab81d61d2a7ea8ba2e6b8c3ad425b45c579a419214d9becd",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.LeftNum"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Encoding.Encode",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Encoding/Encode.lean",
+   "release_sha256_lf": "02a8c609e5e878c6bef8ba18800d92745bfc40063734532414ce490a6c084b70",
+   "body_sha256_lf": "34678a797295f3e402becc6aeb20ab42efdafd2c914bc0b533833b115ddcac15",
+   "shipped_sha256_lf": "a05df77be6e7e4c9f0dad1d2e1301e681efec212809a45a4e01f427d1240f91c",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Step2"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Encoding.Encode2",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Encoding/Encode2.lean",
+   "release_sha256_lf": "cdb6b5d63b4a63a798d2ef724595bcf677ebeb641ea83a7e29c78b3534194119",
+   "body_sha256_lf": "0f3ea3f17aaff7da347110443e4ca6e2ef8ddbb30504fbf7e14dfa4babd83713",
+   "shipped_sha256_lf": "daab4b78d03012e9a73158d9f97e03bff7c583f6fe1c90e32f756dfbd004e203",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Machines.LoopInput",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Iterate"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Encoding.Encode3",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Encoding/Encode3.lean",
+   "release_sha256_lf": "d5cf738ef6300581446a487cf33bc9d2a4edfcac34fd3600631f108357944512",
+   "body_sha256_lf": "78f368f652e62a7a91a7b1736a414e24e85fa935c50892f60fee11dce0215512",
+   "shipped_sha256_lf": "81e69ccfb0d7e666462c94751baafbac14c14e9e8f16663e23d6903966e1910f",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Pack7"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Encoding.OptionEncode",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Encoding/OptionEncode.lean",
+   "release_sha256_lf": "06792ad654eb4ff0a9956f89742ee7898aca8767cd40246d4d16f58db0fa68a9",
+   "body_sha256_lf": "7aaedbb8b2696340d07751ef625696e9c133fe85b1a1024aea2a810f62fefb79",
+   "shipped_sha256_lf": "b84214e528a745bec3c38e47b39fe75e235825e1df905f0fae54fbc9f227b913",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.State",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Pack6"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Encoding.PushWord",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Encoding/PushWord.lean",
+   "release_sha256_lf": "2f3855dd53e8cfd18cead32e2f3b125accfe83b4d7a18be65b55ef48491a82c0",
+   "body_sha256_lf": "17fcc0a7e3f92ee51d7117cd623af99d57983c6e097ba90e97c88175c7dff18d",
+   "shipped_sha256_lf": "da7c93082b6be1c3aa7472bfda96fffd66ba1833e1939db833156992818dc76e",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.StepThen"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Encoding.RationalInflatedShape",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Encoding/RationalInflatedShape.lean",
+   "release_sha256_lf": "366a4ddc7596e3c8221d2702fc5d8da0e5b9cfabdb44eb64ccbc45b5fb566388",
+   "body_sha256_lf": "1c6a5f4f9c0880f2f7c2f35ac5a77b4c330c107f6f1260d2b3e31b4cd34e1020",
+   "shipped_sha256_lf": "94b389a7ec5484f8ac043d5332b3c6fdf0ec9c2681595baae32dd4ea3594e21c",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.CenterUpdate"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Encoding.Reencode",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Encoding/Reencode.lean",
+   "release_sha256_lf": "4807fbcbed7371b6eea0f2d325472ee94f845aca8ec7afd25a7590da80c01f46",
+   "body_sha256_lf": "bc57743c61c729a0ff73fe5821a12755f8e541e033385a9cc2d8235d87bed96d",
+   "shipped_sha256_lf": "9762979f979937e06b574a3ba3bf34710be0a764d751eda9364d93880bd5350d",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Model",
+    "OAI.Combinatorics.KMedianRecovery.Sampling.ExtractPrefix"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Encoding.RowEncode",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Encoding/RowEncode.lean",
+   "release_sha256_lf": "1c039c89f17c9badc93d7a45e8b8dd05d90117e41feec79a9f347e9cafd2b032",
+   "body_sha256_lf": "f53c8146b9c53c02d142fe861d2078f733f63553c74c8e95a05fefdded7a259a",
+   "shipped_sha256_lf": "6e0333f1a73324681e65b7216bd7b095aa9831e3103df54d62d172c99c2372cc",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Op"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Encoding.Words",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Encoding/Words.lean",
+   "release_sha256_lf": "25cb71b32e3c4c3986d641c794fbed188eb9ca4e3c306e7e0b7ad3499dce5086",
+   "body_sha256_lf": "af93eb640d366ccdfb8f0ea3a77c3d2121a590785387d2337899c956f73cbfea",
+   "shipped_sha256_lf": "afcd36df43c7d31aec854725af4c7c62be92fb48e27afaa9031b35df5e633070",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.NumAbs"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Geometry.Nearest",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Geometry/Nearest.lean",
+   "release_sha256_lf": "9a5901815b9ba179231e5fd6987158367fc016ff65082c135bf604335548bfb5",
+   "body_sha256_lf": "2dcb550a578599b8fb2a861654cda5f22b0c042661e1e3de08be1255bb82872f",
+   "shipped_sha256_lf": "716dc235cb671efbd2fc6859429db0c50b7f54c6b740f1f823ed1de54c405cbe",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Strictness.LinearPayment",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Form"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Geometry.NearestDistance",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Geometry/NearestDistance.lean",
+   "release_sha256_lf": "a352ee995a6eed01996dbe5e86088e8ab90b36d48a2d599af4beb787cde31cc9",
+   "body_sha256_lf": "d4d8050170b6ca709fccb190f1586514705e7b2c765714e0c538786c66ba0d39",
+   "shipped_sha256_lf": "410b9b055040f3b91554a2c3a8f50141239edfdd8cad183658f082123579a7c5",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Machines.LoopInput",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Machines/LoopInput.lean",
+   "release_sha256_lf": "f780ea5c239fee6a6e2c2d56ec433f56cedd9028fbaf4c5277ce66be9cc94b86",
+   "body_sha256_lf": "497d7589792a8a4a5433ead11670c4e6298287562b179a548bd61f6f24e02cd5",
+   "shipped_sha256_lf": "a39b3cdd6a5ffa9107e043787c4773d0e082856756d1a06a419adc44f35da8e6",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Freeze",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.GetRow"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Machines.LoopInput2",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Machines/LoopInput2.lean",
+   "release_sha256_lf": "58c8c5a369d17f3a6ed917564a21fae74e6351267a43a3017fdbd0b7110564bd",
+   "body_sha256_lf": "c1242a8d278a3ba98c3812be58a6e2cc7130337b414cf7c4960c3488d8151fb4",
+   "shipped_sha256_lf": "d033f7344bc343a213af25a49a407d2ac6032e1efecbae1a4fb3ee9c3a1c00b7",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.GetRow2"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Machines.Program",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Machines/Program.lean",
+   "release_sha256_lf": "6d257ab1bad847033c06cb6fcfe0237e5999857eeec0afa3a7b36159a9c397d9",
+   "body_sha256_lf": "6bf3a9c80c1c852a2a54667fb14e36f6a7e9843fb824704f982cb5f956e9dacd",
+   "shipped_sha256_lf": "9a36371baa649122d83900c24fd27fd1dffba45d55b333e2885762837385dda1",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.ExecutionState"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Machines.Program2",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Machines/Program2.lean",
+   "release_sha256_lf": "4f6736b303cc715a1e022b26da90656ef6ee2cbeba05b493f5023cc9b8ccf9d3",
+   "body_sha256_lf": "5ff8d513782692ec5b6518a49ab775a5909aaae0757be19255ca4a322f0212d4",
+   "shipped_sha256_lf": "7fafb653910dec77816b869c1748f42cbc825713fac8f181025e764c968136d5",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.EvalTrans",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Stack2"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Machines.SubProgram",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Machines/SubProgram.lean",
+   "release_sha256_lf": "36a594d3f5cb72ad391f5463a2dbce6696b34b85f372b7d2788589b2b74065a8",
+   "body_sha256_lf": "957ea0ab311a059ff57e94c75c33856f5102d1df080ca1b3bc9489418e539713",
+   "shipped_sha256_lf": "2d1fc1214dee8af2b261b986455a0ac2062e0047e1e76ce74e28288545e54de2",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.BorrowBit"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Model",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Model.lean",
+   "release_sha256_lf": "d57e5e2f0b5af492e37cfe3cbffab856ff9dcc9be11f93c96aeeda6784734044",
+   "body_sha256_lf": "15383ecc4b350eb1092afb36354fa2f7fa046405351076b9c104d552c46eac64",
+   "shipped_sha256_lf": "d4920be9f726c9c4c189cb774384ebe983f9e722d7a0517d0f1dacb2a298fe21",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.BorrowBit",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/BorrowBit.lean",
+   "release_sha256_lf": "4e1859ac940a1d38e6db41175760cff355c419638e527dceeec7a8333b2a5b53",
+   "body_sha256_lf": "174bc0899e4647418a435d8e9d681a1c9e83d12288fa1ca0a36edfe9e0650a0e",
+   "shipped_sha256_lf": "ae3eaf2b946a0151418a7a6e2ced0b10ff852b0ef3cdacd0d2a493f0cf881075",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Normalize"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.CenterUpdate",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/CenterUpdate.lean",
+   "release_sha256_lf": "007364b347e5307e49efdea7c820acbc7e800906a839a11247747e9c118a8d90",
+   "body_sha256_lf": "92c4e2c6d102cb0c420306ce7b353a03519babf05b649685767c76bb2cfdc9a6",
+   "shipped_sha256_lf": "523cfa07c92d18663783640a3fc425b8158df1b80bfee752574586d870c78b4a",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.InflationPos"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.CommonDen",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/CommonDen.lean",
+   "release_sha256_lf": "9053f3bbc784302adb85977c590ef0b64405dec85bd2c8f0a1386cd739723f39",
+   "body_sha256_lf": "fa5aa49e175d08b1f58032821265a6b1581a28e7038d549894ae27d550ab805b",
+   "shipped_sha256_lf": "85464bf013eb4c2b2156817fa555989cf1c4496f9eaf80427755310b5c2c1fe2",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "Mathlib.Data.Int.NatAbs",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Freeze",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Height"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.Computes",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/Computes.lean",
+   "release_sha256_lf": "aae51b3f7bf0962ec0ccd42cdf396ae1c4d378087cad13ec19ae98404f4c16a0",
+   "body_sha256_lf": "30e8862298f87a9e65b7f16a1508587901838ea8bb5c1019fa30250e3920381e",
+   "shipped_sha256_lf": "5b349e1dd4535905baeb350f75c82634ea7405871fbc50b181bc0757faebae9e",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Store",
+    "OAI.Combinatorics.KMedianRecovery.Machines.SubProgram",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Store2"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.Copies",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/Copies.lean",
+   "release_sha256_lf": "3e1fde699cbbf218551f669d9e89cac360eb47fa28b6043a68b316dfe52c6cc6",
+   "body_sha256_lf": "31317d9b3ced4b9f953462949bfa00ee89110755e6fcfea1dacccc8c717976dd",
+   "shipped_sha256_lf": "b227608e8cc2f5055c63b0ef2d0af4585e084c022f28407739c6fea1efd35406",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Step"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.DigitBit",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/DigitBit.lean",
+   "release_sha256_lf": "5b7f643fa164852a64f1d812966620f8f4d4f377a1fddf240b1480a94700b236",
+   "body_sha256_lf": "3d99544b1223e631e5ae882cc2e87ca45cbad34ef685e53a9b35a5b9b27105d1",
+   "shipped_sha256_lf": "5876c3978a19b746e3eefc753b6260d93b3c9a55d3c663ed4e61548a60357a2e",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Pack"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.EnumeratedRow",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/EnumeratedRow.lean",
+   "release_sha256_lf": "952c560a3569a238fe3455d77cce4fe6657aec408a9c0832fe5526b0336c9202",
+   "body_sha256_lf": "16f95ac086daec9a1ac6b86b6be60a1c209ee9aa4edfd4bacd2256a34d5c77ef",
+   "shipped_sha256_lf": "e7011c5914a2fc4f72e02492617f43acf4a6a8f9bc417cc00ff5a9e717d2170c",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Geometry.Nearest"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.EvalTrans",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/EvalTrans.lean",
+   "release_sha256_lf": "f4ff79b7f4fed94702566725b17bc3ac78367fe52384c2cc9ba0d33c86593cc0",
+   "body_sha256_lf": "b51fa9f307ffebcd7fb2d446738ec31894e630f94b8b5858d82879bc1b8bc802",
+   "shipped_sha256_lf": "369d2231f605d472a899d4e7538e3828386d5f530775aa6a4963951728d3951e",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Model",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.FrameStacks"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.ExecutionState",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/ExecutionState.lean",
+   "release_sha256_lf": "f1529ba4c6799122293f2306e36cee9cb214b34b3b4621dd4bf9585e30735ca8",
+   "body_sha256_lf": "5f7befe9143d600d7218707c2bb3f03c393cfa9eb55f48b227898c93890e44ea",
+   "shipped_sha256_lf": "d8e35d1a7f0aca84f7c6b78f5c11e59956348bbb0b7072c60266892ed48788cb",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Geometry.NearestDistance"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.Form",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/Form.lean",
+   "release_sha256_lf": "67212f88aae01cf143e056dece9bde8469c26d7285fe9889207098a374744071",
+   "body_sha256_lf": "b09a5483fc72e70f9cb60243aa590691cb38e97ac94595eca97f76ac045df74c",
+   "shipped_sha256_lf": "c2590b757e6352ad6bc27fdf7f845bd6f58a52f0f4429f67f39b71ec9b894c42",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Row"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.FormTrans",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/FormTrans.lean",
+   "release_sha256_lf": "c58cdb5dec66ec22fcd7d4e7ee751aae0e9e7fc7c45df9c753f2af7d7620386f",
+   "body_sha256_lf": "88c92b988ee5cdca9a130c5e263e803104aaf1bea77b9919debcaf33b53edb66",
+   "shipped_sha256_lf": "97615b832f397b7066e64137ecd8be10e794c584046d31e930970a480e2ae3c7",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Encoding.RationalInflatedShape"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.FrameStacks",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/FrameStacks.lean",
+   "release_sha256_lf": "855f219272d8e6ce12237c985395cfac1e2ce62d547f4fd7359a974e8df4cbbd",
+   "body_sha256_lf": "438dcae6e164bcf10a29fa10748f86739cc815e881e79c24838fd78b4d5d2967",
+   "shipped_sha256_lf": "1932978ae897d8599e62339afe026c1c68e6414beda0bcc19b9cb5fa4f5c2f95",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Sampling.ExtractPrefix"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.Freeze",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/Freeze.lean",
+   "release_sha256_lf": "fa6b983e70e7251473a8d74ff9734f91c1e1ccba47dfc4b04a945fed3b450f37",
+   "body_sha256_lf": "d00259e3dab312cfd0e9a10e6ff71eefae82d05364e9a5331b6f65e8696c4ed5",
+   "shipped_sha256_lf": "cb439b526f5daf283d9a354394decc6863e3cdf4836390b640f5de92cde1f856",
+   "proof_edits": [
+    "determinant_eq, case n = 0: `rfl` replaced by `simp [determinant]` (the body of Mathlib's BirdDet.Spec.birdDet is not exposed to other modules)"
+   ],
+   "imports": [
+    "OAI.MatchingDependencies"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.GetRow",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/GetRow.lean",
+   "release_sha256_lf": "3582ea9c7d951404639659db48eb1af023c9264ee314b8f778370203d48b2a71",
+   "body_sha256_lf": "d6c66cbd4b4e1370387c45beaa1b0a631127e646e1ae5ef59bb5da58f86a9db9",
+   "shipped_sha256_lf": "50972db05fc99d2f8998c518889420bdb80c5bd84d01b28fcc11d26de8ff91e5",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Encoding.RowEncode"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.GetRow2",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/GetRow2.lean",
+   "release_sha256_lf": "4f32657f57e89e203a9b0679b9f209cf3759d8aff845009f1c3c044344857536",
+   "body_sha256_lf": "e549d3754a255c868de6b5bf12724caece39dcddc5cabc152acea0a69373ad05",
+   "shipped_sha256_lf": "60dc12d17426c415d05a3fb58c209fee3cf1be2c824901ec2d5a65645342f166",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Encoding.Encode2"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.Grid",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/Grid.lean",
+   "release_sha256_lf": "7e0869dc7dcaa70c8186c4ead8b8fc1c1f37d8d0a19c99c7de0670c1fd0887a7",
+   "body_sha256_lf": "15b4bd01882c9479dd4939a9a808641a6af5889d6298f56be9c364e3547d3865",
+   "shipped_sha256_lf": "96d1899e2115bf30cc0dd281e950b649127aec1375d1db3a8ae6a8d01fc63fd5",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.InitialState"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.GridFloor",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/GridFloor.lean",
+   "release_sha256_lf": "f431a4d663b8098f65c917916dc69a6a4e07c5c4b4d18066c6f860de8a2ade62",
+   "body_sha256_lf": "48a2164c965b3e7213637352bb88e3b8ed71d2748273dd740241542a820453a6",
+   "shipped_sha256_lf": "485fc1f3faa4130d62bdf6e622b10d7e34bd4ffbf6b995da3d02fd3c40e1da64",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.Height",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/Height.lean",
+   "release_sha256_lf": "97cf983dc7711b29ad4b0194ec514716ba50e5f341fdec78cae10da24cd691a5",
+   "body_sha256_lf": "936d1aa9a7a97f06cea60874f34e89e184ff91230b63bc9ac851779ad1cb3341",
+   "shipped_sha256_lf": "11021e4fdbe2987817240c9f9966e7ef2d5ee82fed30c77dec88aa273a08fb3f",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.InflationPos",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/InflationPos.lean",
+   "release_sha256_lf": "026cf876cf5023cea54a633428f4d1fb768c5f32dea108394f6758d4ebb3de0b",
+   "body_sha256_lf": "c858b05107a0ad52735b278191d7f8eb9e4f05c00686e90c5c1c37a8cba5f262",
+   "shipped_sha256_lf": "587745384af52e6b5347828b40a538eff0c1eca1e3bff60d9a19859100d974b6",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.RealVector"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.InitialState",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/InitialState.lean",
+   "release_sha256_lf": "cc7039603a7289bc23eeda0461618ee506e82bfc074cc366b0cc578fbb01089f",
+   "body_sha256_lf": "f57d47e46a03d1ab42825ebfb464ed0ef2d92f2e994a317186e58ea6b2c251ff",
+   "shipped_sha256_lf": "5cb73988771ae43ad7bee9e44e4c16904b4f4fb818347b47d190ef753a2ab071",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.ExecutionState",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.IterationBlocks"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.Iterate",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/Iterate.lean",
+   "release_sha256_lf": "0410c4c64c2b6485ba71c0d93bc86a9c2f6ab7640b81e29a0eed3deaee332e7b",
+   "body_sha256_lf": "eec7132f4d388bb7c51838af52b7617be709cc680f368a8a693a20e684e72307",
+   "shipped_sha256_lf": "1512ccc4e73090626896c33b344c618515adda7f406fc4db429b4049984cd45a",
+   "proof_edits": [
+    "determinant_eq, case n = 0: `rfl` replaced by `simp [determinant]` (the body of Mathlib's BirdDet.Spec.birdDet is not exposed to other modules)"
+   ],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.CommonDen",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.LengthPolynomial"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.IterationBlocks",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/IterationBlocks.lean",
+   "release_sha256_lf": "acfb5fabda87553b626b22b4fef782627c3e49e53e3bff5422af0cf206dc8a6b",
+   "body_sha256_lf": "540d57e991eee016e22ccf980150b205d48eaae1dd488befcf4859bec7225a64",
+   "shipped_sha256_lf": "d28d8303930e97c8b3a56966714b15b1ea29feeea9932916162d18fe26b2187c",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.State"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.KindRows",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/KindRows.lean",
+   "release_sha256_lf": "676d10f80bddc9ebdb5d9a062473494a401c83135b9ba5c28c169130343360e4",
+   "body_sha256_lf": "8fea9ef8f91ef1090d70999164ca7a02df9e0b7aa59e45921fef7a79beca1bf3",
+   "shipped_sha256_lf": "8e8e21fab583a107b087309b4d37bfaa294d87d1133208c058896604ac1c8391",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.EnumeratedRow"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.LeftNum",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/LeftNum.lean",
+   "release_sha256_lf": "96d772461183c68593cc68c7f91132d8127f92b249be1ce2cd98cf6ab21da29c",
+   "body_sha256_lf": "f525bbac408c243ecae190fe1df68b38e426888c4bd5b709eb9bdae1b8d136ee",
+   "shipped_sha256_lf": "4fddd828c482345e8d423bb98c151743eb3e4286ec1a3486fe1623505777aa8b",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.MulComputes"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.LengthPolynomial",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/LengthPolynomial.lean",
+   "release_sha256_lf": "928d45c8393cb8277ea78dabe3fd98a997b70e2ba75fe42e5bf09ede023d1f9a",
+   "body_sha256_lf": "820056a0ad22d49ada62ce2c72f50dbee2df1645cef3571753f102761aeaf165",
+   "shipped_sha256_lf": "731bdb3cb612e551bbafd1e3d5c4d7717f237e9957f6ade3ec9fb663b965bb69",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Pack3"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.Mul",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/Mul.lean",
+   "release_sha256_lf": "70862ff2a524294304f69a4a9d6560d46f041cce6f157a980126fed9c2e49057",
+   "body_sha256_lf": "53d9ccfae9153b9814e49268f3eaaac54ba0067d6d63970d1d854aa0a34e32be",
+   "shipped_sha256_lf": "0e9239bc53c6ce2514b6208cabf53e392b423939a7107f010da51288801cd648",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.EvalTrans",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Normalize"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.MulComputes",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/MulComputes.lean",
+   "release_sha256_lf": "17233517ae98643eccc92f2ed5e530f3ec8c4785e2ddbaf9d01a2ba15e0ecbe3",
+   "body_sha256_lf": "2dc2a0a6caeafdce1b133ea6fa6453f6d77ae16760c1780f92029311f4ba4af1",
+   "shipped_sha256_lf": "9b6b97d3f2ceefc443437c5c9bbd4de31c490ee19e041d4a460880154ef95625",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.ProcessOutputs"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.Next",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/Next.lean",
+   "release_sha256_lf": "16946c3046594b7de3f49d01f6a29ea336b2d85425b990012443635d681e8a61",
+   "body_sha256_lf": "e76911d1a351c87f1127f60ca964c9a0e9e914f91e89cb1a6f127c79d972b4df",
+   "shipped_sha256_lf": "57c24439a690739042efa3a3174c9878021b220df4bc0df04ce13fb7d257fa4a",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Copies"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.Normalize",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/Normalize.lean",
+   "release_sha256_lf": "1b24f663257457fddfaebba959220426fbe7d5bd6434705716c6f8fc3a5c67d7",
+   "body_sha256_lf": "60df4faddf72684da4d945a5fb9d71315910e105015e53bfd30bcfbbcc7b2854",
+   "shipped_sha256_lf": "31306703c8a3c4b3bc88c49fba7a1dcfb9d6a8e8e353da4145f48b0e7c66f3e1",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Model",
+    "OAI.Combinatorics.KMedianRecovery.Encoding.Reencode",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Value"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.NumAbs",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/NumAbs.lean",
+   "release_sha256_lf": "6698c454a025ddaadc01b97663ed718db8a1e68384eb9dda871e0b613631d9fa",
+   "body_sha256_lf": "8ee81005f0703d587d80f6a06b7d92b8fdca13dd75c84107402b6d563183901c",
+   "shipped_sha256_lf": "1fc6f2d1eb9eeb77985c926728e1fc5f5ec42b897b0aa8e60fdedb191e95af74",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.RealVector",
+    "OAI.Combinatorics.KMedianRecovery.Encoding.DivNatWords",
+    "OAI.Combinatorics.KMedianRecovery.Encoding.Encode2",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Next"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.Op",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/Op.lean",
+   "release_sha256_lf": "a31333080f85e4de0ee5f278e9da01118c0cee39119dbcbafe1e38e4cad03fc0",
+   "body_sha256_lf": "d6a5282b094f273f4891d2e7552d574d61e3578dfb26f95de966e2d1bf05f1d8",
+   "shipped_sha256_lf": "93a079813b959618b51d4b074e2a967276c46e7c58790fefd525efbe0aa89272",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Encoding.Encode"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.Pack",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/Pack.lean",
+   "release_sha256_lf": "e7089bdfdbe9930284e796ed5ff7ef37dd4e447ee71fcc023073afacda730cce",
+   "body_sha256_lf": "c5754a714e532e1f67751d72610a4b1c79460879519f4c6ec191a997e7af1549",
+   "shipped_sha256_lf": "354d99f81fce16c3a21302293c2044bf1157640dd2348a4960dc7c1b82733521",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "Mathlib.Data.List.TakeWhile",
+    "OAI.Combinatorics.KMedianRecovery.Encoding.Reencode",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Computes",
+    "OAI.Combinatorics.KMedianRecovery.Machines.Program2"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.Pack2",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/Pack2.lean",
+   "release_sha256_lf": "8b5167540aebed4a69f21f71a9bc34044583a72eda818f669373aabd296dd82a",
+   "body_sha256_lf": "99af16ff2907fc47493720efc3993d2c46f28218104ced16ab4411fd32f7761b",
+   "shipped_sha256_lf": "da2f142da21d4c3c7203ca2602de3f555609491284b231990607b743b3f14e79",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.DigitBit"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.Pack3",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/Pack3.lean",
+   "release_sha256_lf": "86fe3a2f641cf3740fa29bdbd05102b6bfe1b2444ca752fa224f4e83864a4fbf",
+   "body_sha256_lf": "a5b60f998d7030bcf9858eee90a7c87a03202725fc00602b0bc55db57b04af86",
+   "shipped_sha256_lf": "fe4d60fc2cf7f4e9f8479312135f9a79169bd13a4d5a7234f83b2da2621ad6ba",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.LeftNum"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.Pack5",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/Pack5.lean",
+   "release_sha256_lf": "c3e8db6e1d40f2a7b94aaa0754c406624439ad719c6b2c6b743ba3b074ead485",
+   "body_sha256_lf": "52fb46b38d66a60e37d0fe58c63e91cd47b963d02d0e7a810f1c0d620f6fc7a2",
+   "shipped_sha256_lf": "4496cf88478ea3e4221b4c20c8384be601065d47592290461e5ca0b3ab636969",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Encoding.RationalInflatedShape",
+    "OAI.Combinatorics.KMedianRecovery.Encoding.Words"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.Pack6",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/Pack6.lean",
+   "release_sha256_lf": "163dc478e9e10f1ca835292a8058a762a88c3a2d2722bd658c6318950caee27f",
+   "body_sha256_lf": "ce1ea291c3b72420c14305049400ab3d69d723a9f9f27c416d25d44f3eb1aaad",
+   "shipped_sha256_lf": "3aacc02b4b33c61c6419658429bbadcb742074f57404526006916c40e2360496",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.GetRow2",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Pack5"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.Pack7",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/Pack7.lean",
+   "release_sha256_lf": "95a4fc67c6e4a92a84b24397bb3d60fc8747ceee06daf7e065f22439dd30dca4",
+   "body_sha256_lf": "e15ce7c3e2a710c81accd95567065a29d4bc6c68265feec22da45206069c6dc8",
+   "shipped_sha256_lf": "bc534c362bf17420ce16743ff2df7b2bfab23212cde1b755056cd84ca90350f0",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.VectorHeight",
+    "OAI.Combinatorics.KMedianRecovery.Machines.LoopInput2",
+    "OAI.Combinatorics.KMedianRecovery.Encoding.OptionEncode",
+    "OAI.Combinatorics.KMedianRecovery.Branching.CopyComputes"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.Pack8",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/Pack8.lean",
+   "release_sha256_lf": "03fa9fd3d3874fcee1877560a2d03eadfb8a13546cddc11b99340bf2b9142eda",
+   "body_sha256_lf": "f1f1f82b4a2ce587e9846e1d06dc67399a2fc3d61877a6f742527114fe3bfab0",
+   "shipped_sha256_lf": "12db498eca1e3968a0cee545f08dfd07a0d8db95e15f3167eee5d11f59701a68",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Pack7"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.ProcessOutputs",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/ProcessOutputs.lean",
+   "release_sha256_lf": "53f521c52105014b02a18f2ce9cae152cba101370f494f04067e7c445c17d6dc",
+   "body_sha256_lf": "42222a096fb800a7922cb05ba55767bf135c3a912569b41522a3d4b2b69674e6",
+   "shipped_sha256_lf": "65a951ace28d4c97a753a6e7c0d70be5f20fff4351b7297a09ee566089b1bf61",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Pack2",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Mul"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.QuadSmulVec",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/QuadSmulVec.lean",
+   "release_sha256_lf": "924ca5879a5fadaf33392e6799af5527157b0df03f87572f2a19ab48afb6cb9b",
+   "body_sha256_lf": "37067060fb97e74447ced71ac899c462c278d1424994946ce2fbf690ff7f240a",
+   "shipped_sha256_lf": "aefd7275efc098494759da3cdd3bdf33d7a395c90f6ef44c59276658448821db",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Encoding.CutMatrix"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.RealVector",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/RealVector.lean",
+   "release_sha256_lf": "4c0ff2de2e7b44d038414c691512137eaad17d23de985d6c5f1f44ee7dd5c82f",
+   "body_sha256_lf": "940fea0e6e2e0f80b2d4007c1adce03dc2bb11c67741cb28ab4e63b3bcf99e9e",
+   "shipped_sha256_lf": "381b10d6f981087087d4c67b00bd6929a82b051ee64a89b782cf044b854d69c7",
+   "proof_edits": [],
+   "imports": [
+    "Mathlib.LinearAlgebra.Matrix.AbsoluteValue",
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Strictness.NormalizedDual",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.GridFloor"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.Row",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/Row.lean",
+   "release_sha256_lf": "dffbd6d08fcf22d21f5ad5642033094f13b4fe198858296448b02df05ea55a5e",
+   "body_sha256_lf": "b149bc989fce904a0725300b0f1dcf867b70d3d1e5f4335b180159c6b726cc48",
+   "shipped_sha256_lf": "afae7a3b5ab047049cb25ae385dc084b9fb386f92aaf35269c969c20c1269018",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.SqNorm",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/SqNorm.lean",
+   "release_sha256_lf": "5a0d1acb1be3df14a0c3686c6e13fc292ae6428f315f84bcca75f722acc0dbb7",
+   "body_sha256_lf": "5f0b3818691fc912e635b8b2d764096427b924ebabd457242becf8f547e9d57f",
+   "shipped_sha256_lf": "8fc927a28f6cb5161e2698732cfc2d1d1a42de1e8cea11e9d5d770c8b5816a9d",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.QuadSmulVec"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.Stack",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/Stack.lean",
+   "release_sha256_lf": "108eaf122413707c23b0275eefc76c372380fa561ea1b4c06c9f1b5274bb05da",
+   "body_sha256_lf": "a90616c3053e8cdf89c4ddf8a93ae86c64f479a28cffc0027426ba1e80d146c4",
+   "shipped_sha256_lf": "cc2fc5d5e21077699029bca6e9958321575410afff6fefbd85a17ae008c321b2",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Machines.Program"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.Stack2",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/Stack2.lean",
+   "release_sha256_lf": "e3eb2356029e09895a90b756444adaab8313247dab5d206ea398c61ebba96c3a",
+   "body_sha256_lf": "d5008ce3627d3e410b2a764b34706f097abe03befaf1195b9924186aea53ab94",
+   "shipped_sha256_lf": "bd8084fe88fd798217f8d19ddad70f20373a03058eefbb44fe4893b097ddf2f7",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.StepThen"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.StackLength",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/StackLength.lean",
+   "release_sha256_lf": "5f81989ec61fd4b9903ac50a2083b882c159b262e59adcdde0c2b9deea1af6df",
+   "body_sha256_lf": "98307f9d28149d39defa92d2eb9569b63e568e7a79f0cc7097d7a2077be522c1",
+   "shipped_sha256_lf": "ba8e9b64e979e30e5aefafb4fcd97c927d9d96baf9d2e3a737be448ca94d3880",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Form",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Stack"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.State",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/State.lean",
+   "release_sha256_lf": "1e07ab26f9daeea2294a32acef807a5527d932032a492257f4f47743a82efd88",
+   "body_sha256_lf": "84db27bd9dea46f3b46afdbea295694c2b09ea7b2f53c5305a30c8d6e850b87d",
+   "shipped_sha256_lf": "9c20d20071386ca652da7a611af5250e639cf59cc209880612476b5864fd545b",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.FormTrans"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.Step",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/Step.lean",
+   "release_sha256_lf": "34f04345f37e7ccfe303e07f82bc1320aff1ffcda2d8606d0662c096e6fea888",
+   "body_sha256_lf": "c4c75f0eae9974bebe01fbd519cc69548ff5a96e5619d404f20a3d058ad0cdc5",
+   "shipped_sha256_lf": "3bcbafc57a9642270976aca959bb08e3936cf857c797c70b76b618dff523a678",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Pack3"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.Step2",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/Step2.lean",
+   "release_sha256_lf": "b4ed30ab775b84992d165dbfc3e59670139bcc6aaf0fbdba4947f1f36e600969",
+   "body_sha256_lf": "a4c8459a0957813c5e8dc483c7d0cdbb17b11609b8f27b778ceff3f6258ed018",
+   "shipped_sha256_lf": "5f0bddfcd27bcab3c7130fe90d1084a377b894ec615aa7b07dafd3e8c2c5ea41",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Copies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.LengthPolynomial"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.StepThen",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/StepThen.lean",
+   "release_sha256_lf": "d53b0090528770827928f92fd3592d61e89fb38d2eac46d813f6209de652025b",
+   "body_sha256_lf": "90948023f772460332cfead6af0a637bb739bbce80010d34843c4e50e7fd2d7f",
+   "shipped_sha256_lf": "4c69234a496e28dff3dda4987f0762cc018b3a62b8cf432a0c7f81260292449d",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.StackLength"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.Store",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/Store.lean",
+   "release_sha256_lf": "399bcebb388c73c8a03cd2d4bf5273f20b4328164e2ecd0a720be11d3ea07f2e",
+   "body_sha256_lf": "91d15b417a8085744c0f96e5d55df85c113e8ba2b80fc307f68ec35e2da4cda2",
+   "shipped_sha256_lf": "3418f6e46a5e52fd47257f7e1efc6d52f68467a99aa5886b4f1fc91befb53813",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.EvalTrans"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.Store2",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/Store2.lean",
+   "release_sha256_lf": "a9c9becd71633e2544fb7581ba2beda2db4aab996f6f438541b58371ee72d566",
+   "body_sha256_lf": "642186880424c70bb0c455ff78a4c1953c7a07f8ee35bd9a4a4b29cf7c70369f",
+   "shipped_sha256_lf": "787cc80e10414eab019b70e901b102b45f88ede12228d9aa28dc7155af74845f",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.EvalTrans",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Store",
+    "OAI.Combinatorics.KMedianRecovery.Encoding.PushWord"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.Value",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/Value.lean",
+   "release_sha256_lf": "69542e5c8c9d2661b5b4138dc1a75550768baab56aa26398e0a563d7419895a9",
+   "body_sha256_lf": "9ee1eaa6cdb1f671ecf0bc58d064d2c77b34f33608e8ea57b5a60f8d8452029c",
+   "shipped_sha256_lf": "c5aacd2645a478eb8d07d2310b67811402985f09f4a0bb9fe90229d4fcdb0c4c",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Sampling.ExtractPrefix"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Recovery.VectorHeight",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Recovery/VectorHeight.lean",
+   "release_sha256_lf": "7b3e71453e3f3fc75b16e3062ffb07ed815a9bfb353a37501c8df40289c29067",
+   "body_sha256_lf": "8e4c87dd6f20ab76f13cd7089dd63046ecb734724378f69433e58a115121037c",
+   "shipped_sha256_lf": "32b1c1bab59da5b886db1f0828364980b5257c24d4f3541c78c464d43907f103",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Height",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Grid"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Sampling.ExtractPrefix",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Sampling/ExtractPrefix.lean",
+   "release_sha256_lf": "0eeec064af23bb8ae48878bd9fcc21f3b38c97eac602d1ab9259baab655faa18",
+   "body_sha256_lf": "526f2377d81d7bfb87933c8bd347b748724099d37cf069bb068335ef33872965",
+   "shipped_sha256_lf": "4dcd31f0a451c6c761dd4ce9db148973a23fa453f9fe9b5e6ea3f3877451d236",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.StepThen"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Strictness.LinearPayment",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Strictness/LinearPayment.lean",
+   "release_sha256_lf": "f4d82421a405e33019642573872359cbbc910eccb1fa604cfe65a699988cec6c",
+   "body_sha256_lf": "d79114ef296a412b1d1554f3d88a8725a67071af2b84303f4fb9342192147e80",
+   "shipped_sha256_lf": "7ca5be27cfe62129cf22a63ec3a08e3b82140d5e1fc1de45fbda8f947e9f66bb",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Geometry.NearestDistance"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.KMedianRecovery.Strictness.NormalizedDual",
+   "upstream_path": "lean/OAI/Combinatorics/KMedianRecovery/Strictness/NormalizedDual.lean",
+   "release_sha256_lf": "d5635dece9827f570e0dbc5138591dba581c8b90f3828473265b9901d244f9a3",
+   "body_sha256_lf": "a97ff3b8ee024493358531b2c6942fbc44c5a45fa12ec7b9ca79a6c81b94da4a",
+   "shipped_sha256_lf": "f0c6e834a1d8f865fca64bb28533f441f9795a21fe851d443c1f81976dc31d30",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.SqNorm"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.PerfectMatching.Basic",
+   "upstream_path": "lean/OAI/Combinatorics/PerfectMatching/Basic.lean",
+   "release_sha256_lf": "ee7e77669d49c481e3b14ec774075e7f71664b239dec5495844ac1bab0c8b6de",
+   "body_sha256_lf": "362e2f716ac454fd17a5d59a2a9727d6309203dd97d3e9e9d57a5650ae97d046",
+   "shipped_sha256_lf": "725a94fbf46cbf4b22e355d68bd94f74cc674d617ab0be85695afb52c67e3de6",
+   "proof_edits": [],
+   "imports": [
+    "OAI.Combinatorics.PerfectMatching.Model",
+    "OAI.Combinatorics.PerfectMatching.Simplex"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.PerfectMatching.CompletePairs",
+   "upstream_path": "lean/OAI/Combinatorics/PerfectMatching/CompletePairs.lean",
+   "release_sha256_lf": "881f53a6c0ba47aed9ebb7a73769238be842a4abb5f7bfe874dfa5cea0194c21",
+   "body_sha256_lf": "86c105291237f588f1a139d25985bf64397f5e383e020291a0406405fe2f4d1a",
+   "shipped_sha256_lf": "71ea6d74ad88ef1b7830e06ae9c961175fd6ffbf2ad6f9593a59549515616099",
+   "proof_edits": [],
+   "imports": [
+    "OAI.Combinatorics.PerfectMatching.OddCuts",
+    "OAI.Combinatorics.PerfectMatching.Model"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.PerfectMatching.Contraction",
+   "upstream_path": "lean/OAI/Combinatorics/PerfectMatching/Contraction.lean",
+   "release_sha256_lf": "9547056951eff39ce1048085a1e9eee533876bbefdb1b63dad788a698c28b894",
+   "body_sha256_lf": "2aa69db2aa419caff913dd3b1029969781232fa50350f3e6787a0586975a5a5c",
+   "shipped_sha256_lf": "ca2f32feb72afd22558f3d00554d02099fd0fa98794a71d12139e7e5b6fda3b3",
+   "proof_edits": [],
+   "imports": [
+    "OAI.Combinatorics.PerfectMatching.OddCuts",
+    "OAI.Combinatorics.PerfectMatching.Coupling"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.PerfectMatching.Coupling",
+   "upstream_path": "lean/OAI/Combinatorics/PerfectMatching/Coupling.lean",
+   "release_sha256_lf": "ece60284549da11c11db63ab41f56859daa576a0e0fe87013531111c0911a6b4",
+   "body_sha256_lf": "e2c09927e02fe332e28cece5d99dddfadff281792ef15fb46eee8b67ae3537fb",
+   "shipped_sha256_lf": "18d340ee5a74c5b41ce9be4fb1bb2bcbcce115b9908a4d0cecd6854c262140a4",
+   "proof_edits": [],
+   "imports": [
+    "OAI.Combinatorics.PerfectMatching.Simplex"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.PerfectMatching.FeasibilityRepair",
+   "upstream_path": "lean/OAI/Combinatorics/PerfectMatching/FeasibilityRepair.lean",
+   "release_sha256_lf": "784210a8733dc08e9d784c36fbf258353a5e5952301b1f76fe222c992a9dc81a",
+   "body_sha256_lf": "61981beac0b3e0d49c4cdc07774a204bea52ce289bf020a2a607ddbafb63b094",
+   "shipped_sha256_lf": "84c113703c61f56421e4096cdb010840299b4c80618f1208407233424dae198e",
+   "proof_edits": [],
+   "imports": [
+    "OAI.Combinatorics.PerfectMatching.Polytope",
+    "OAI.Combinatorics.PerfectMatching.CompletePairs"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.PerfectMatching.Model",
+   "upstream_path": "lean/OAI/Combinatorics/PerfectMatching/Model.lean",
+   "release_sha256_lf": "0096d3569633caeeb63862f2e579fa28b07fb0150f78eb91fefc344a255c4051",
+   "body_sha256_lf": "58e1152362b647eddaff6b54dccc11a516a80475e94a5159f7832d485cd303dd",
+   "shipped_sha256_lf": "a048d2751de1ed3e52b1df5e729bd47bcddbf7d8588bcbb1419289666a81d1d0",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.PerfectMatching.OddCuts",
+   "upstream_path": "lean/OAI/Combinatorics/PerfectMatching/OddCuts.lean",
+   "release_sha256_lf": "ac9f67a1895d91f2bf73d7078d6de6493b35fc3284ba8f675651377d2e6d44a7",
+   "body_sha256_lf": "44a701b0b5c271952598b465ab20925dc5e2bc5f62c612f0ca2aa71db47f375a",
+   "shipped_sha256_lf": "c288ad5cf5601413742dc09d4607ea7cf87bdbd9502a6d042917dea8e6a92082",
+   "proof_edits": [],
+   "imports": [
+    "OAI.Combinatorics.PerfectMatching.Basic"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.PerfectMatching.Polyhedron",
+   "upstream_path": "lean/OAI/Combinatorics/PerfectMatching/Polyhedron.lean",
+   "release_sha256_lf": "d4f99c3a3e6c6cf0e9272baf42caae3e8776114cead488efa668f80d9de37fcd",
+   "body_sha256_lf": "c2f921e19ea2665605f77ba455ea7c09601a19664d775bfbd570d94d0a15b42e",
+   "shipped_sha256_lf": "cb7b03b7cee064bc4ef20bc561248dc6a896b5b6d1f3427395e4e47dcb7125e5",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.PerfectMatching.Polytope",
+   "upstream_path": "lean/OAI/Combinatorics/PerfectMatching/Polytope.lean",
+   "release_sha256_lf": "e1c1e2cdd00e739fad23049751b06e5c82b07b83a4978cbf761f3006181f7906",
+   "body_sha256_lf": "739e7b87b9290e790db689cb1eb0c1603028025951012adda3d47d102de3bf48",
+   "shipped_sha256_lf": "0137f8d0e636e3b677fdc534bf81b5fc4ce68e0a0b0ac31ba4a14bc3e4ac013e",
+   "proof_edits": [],
+   "imports": [
+    "Mathlib.Combinatorics.SimpleGraph.Tutte",
+    "Mathlib.Analysis.Convex.KreinMilman",
+    "OAI.Combinatorics.PerfectMatching.Contraction",
+    "OAI.Combinatorics.PerfectMatching.Polyhedron"
+   ]
+  },
+  {
+   "module": "OAI.Combinatorics.PerfectMatching.Simplex",
+   "upstream_path": "lean/OAI/Combinatorics/PerfectMatching/Simplex.lean",
+   "release_sha256_lf": "bafdc74f935ab94433c3660c5c0118e2ed0aaf48bcfe6272f91e6ffb02036a0e",
+   "body_sha256_lf": "e110a2e053d42ab73e6d9b4730d8b45574ede87b141d205de2f535bf5b7e8d4a",
+   "shipped_sha256_lf": "49f0b0b1e9a3572f740471f6182ea83c8bd334f2eb3fe86e1080b9890a965af3",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies"
+   ]
+  },
+  {
+   "module": "OAI.Computability.MatchingCount.CutAlgebra",
+   "upstream_path": "lean/OAI/Computability/MatchingCount/CutAlgebra.lean",
+   "release_sha256_lf": "7d4eb37e7436296ee8feec7ebc312f3105cb8c5fc45c073b5fee9bd64923c456",
+   "body_sha256_lf": "c9df9914fef12a5c5398170263f4b8a6d9928e3babbe428d7872aef99ff64f80",
+   "shipped_sha256_lf": "c1e486d60c6cbc768420d8da57b62e6c4615a9edcf42b0cfd0edc7f18d244186",
+   "proof_edits": [],
+   "imports": [
+    "OAI.Computability.MatchingCount.UnitFlow"
+   ]
+  },
+  {
+   "module": "OAI.Computability.MatchingCount.OddCutParity",
+   "upstream_path": "lean/OAI/Computability/MatchingCount/OddCutParity.lean",
+   "release_sha256_lf": "edba7864489c6152cada46b2bbfa5b9f4d32539877679fe012a06ab981ca4579",
+   "body_sha256_lf": "be5d2108beb2c85b2de41f70ab876f585052d4a4ad341e754ee5a64225de6f06",
+   "shipped_sha256_lf": "d9d2fe05fb08bd2e7d90e116e89439f15fafba5459f3aebdbd6d7d8c69b4af2f",
+   "proof_edits": [],
+   "imports": [
+    "OAI.Computability.MatchingCount.TerminalMincut"
+   ]
+  },
+  {
+   "module": "OAI.Computability.MatchingCount.OddCutUncross",
+   "upstream_path": "lean/OAI/Computability/MatchingCount/OddCutUncross.lean",
+   "release_sha256_lf": "0430ab9e0b23d3e1572c7350f4b7be75e41c801f5fffd6b054bfb8db4cc2806a",
+   "body_sha256_lf": "046a4c7a0fadc948260b64492456e724cfebf16891d1cf0538d922a016393a34",
+   "shipped_sha256_lf": "2e92970dfa854b0cece23257c2e75173cf4430b7cb58046c0ede9932114267ec",
+   "proof_edits": [],
+   "imports": [
+    "OAI.Computability.MatchingCount.OddCutParity"
+   ]
+  },
+  {
+   "module": "OAI.Computability.MatchingCount.ResidualSearch",
+   "upstream_path": "lean/OAI/Computability/MatchingCount/ResidualSearch.lean",
+   "release_sha256_lf": "4b1c120a2e1fed18223435abc3530b39fc7e186240c395f94cfc715f79c28f55",
+   "body_sha256_lf": "64db70ee5688544dae82389b2d93ad1c88b31545fbca08b132cd569cc26e17c9",
+   "shipped_sha256_lf": "21751c0f1d1ca0da8fb5fe7148800a0bed69275bfd591b3c7f1ba420b1e83864",
+   "proof_edits": [],
+   "imports": [
+    "OAI.Computability.MatchingCount.CutAlgebra"
+   ]
+  },
+  {
+   "module": "OAI.Computability.MatchingCount.TerminalMincut",
+   "upstream_path": "lean/OAI/Computability/MatchingCount/TerminalMincut.lean",
+   "release_sha256_lf": "6c5443a007abe53fb5a64743c8ac11012c627409493846f5e00f3b096209ff62",
+   "body_sha256_lf": "c8dea97b91efaeae2bc010b8b3677c3a920a4a57a9ffdcd04e829d8f71f75f42",
+   "shipped_sha256_lf": "3d28e3535f89576e59b601542043020b64e57c00e91cad5a8201ea35106e2810",
+   "proof_edits": [],
+   "imports": [
+    "OAI.Computability.MatchingCount.UnitMincut"
+   ]
+  },
+  {
+   "module": "OAI.Computability.MatchingCount.UnitFlow",
+   "upstream_path": "lean/OAI/Computability/MatchingCount/UnitFlow.lean",
+   "release_sha256_lf": "3825c3df2276cc5ce356bb4a05fdc504cbbbf803412603896e712b6e9014d640",
+   "body_sha256_lf": "34d3a5b235549b573b458291b03ddadd4d611d3cddcc08c65b8ab77ccd1a6cd2",
+   "shipped_sha256_lf": "ce3c5f191a7f2fa09ffa6c055b9b52cd7cbd4425274de749b0e2066a511d8305",
+   "proof_edits": [],
+   "imports": [
+    "OAI.MatchingDependencies"
+   ]
+  },
+  {
+   "module": "OAI.Computability.MatchingCount.UnitMincut",
+   "upstream_path": "lean/OAI/Computability/MatchingCount/UnitMincut.lean",
+   "release_sha256_lf": "8c3404d73c1a934502ad6686a38c776bfd638770c915278322e8239dbc1cbf05",
+   "body_sha256_lf": "f88ecaa6c3fe6ebfb8661368a0d3fc753a7ef61bcedd892a242ec6048649390b",
+   "shipped_sha256_lf": "ad202b2c3bbb546d4e11e56656f052c6ba5fe2aa489120fcfb6bd8fa9903b484",
+   "proof_edits": [],
+   "imports": [
+    "OAI.Computability.MatchingCount.ResidualSearch"
+   ]
+  },
+  {
+   "module": "OAI.MatchingDependencies",
+   "upstream_path": null,
+   "release_sha256_lf": "27f73e13345d58686e7343374bbea763b58dd238d413a0c012e09ad988f114ee",
+   "body_sha256_lf": "48d2acf73dba880139bae295ceddcc087049add8f0d0d1a4b6351a849c8f876f",
+   "shipped_sha256_lf": "8f541563c48d92dfe745d66020c78da8e1710ccf139670c59a41ef6db1dc0d67",
+   "proof_edits": [],
+   "imports": [
+    "Mathlib.Tactic",
+    "Mathlib.Analysis.Matrix.Order",
+    "Mathlib.Analysis.Matrix.PosDef",
+    "Mathlib.Analysis.Matrix.Spectrum",
+    "Mathlib.LinearAlgebra.Matrix.SchurComplement",
+    "Mathlib.Analysis.InnerProductSpace.PiL2",
+    "Mathlib.Analysis.Convex.Extreme",
+    "Mathlib.Analysis.Convex.Combination",
+    "Mathlib.Analysis.Convex.Caratheodory",
+    "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+    "Mathlib.Analysis.Convex.SpecificFunctions.Basic",
+    "Mathlib.Topology.Order.Compact",
+    "Mathlib.Topology.Instances.Real.Lemmas",
+    "Mathlib.Computability.TuringMachine.Computable",
+    "Mathlib.Data.Rat.Floor",
+    "Mathlib.Data.Nat.Log",
+    "Mathlib.Data.Nat.Bits",
+    "Mathlib.Data.Nat.Sqrt",
+    "Mathlib.Combinatorics.SimpleGraph.Matching"
+   ]
+  }
+ ]
+}
